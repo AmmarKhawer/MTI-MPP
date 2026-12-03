@@ -1,7 +1,5 @@
 # MTI: Selective Prediction via Margin Trajectory Instability
 
-Code for the manuscript **"Selective Prediction via Margin Trajectory Instability for Molecular Property Prediction"** (Khawer, Qureshi, Wang), currently in preparation.
-
 **Margin Trajectory Instability (MTI)** is a post-hoc, label-free reliability score for selective prediction. It ranks test molecules by how much their signed decision margin moves across fine-tuning checkpoints relative to the final checkpoint. Low-MTI molecules are retained, and the rest are abstained on. MTI never changes the classifier's prediction. It only decides which predictions to keep.
 
 > **Naming note:** in the notebooks, MTI appears as **Soft-SPTD** (also spelled *Soft-STPD*). It is the continuous, margin-based counterpart of *Hard-SPTD* (Selective Prediction via Training Dynamics, Rabanser et al.), which counts discrete checkpoint label disagreements. The weighting exponent ρ in the paper is the variable `k` / `K_LATE_WEIGHT` in the code.
