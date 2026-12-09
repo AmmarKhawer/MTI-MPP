@@ -1,6 +1,6 @@
 # MTI-MPP: Margin Trajectory Instability for Selective Molecular Property Prediction
 
-> **Status: manuscript under review.** This repository accompanies an unpublished manuscript and is provided so that reviewers and readers can inspect and reproduce the reported experiments. This README will be updated with the final reference and an archived DOI if the paper is accepted.
+> **Status: manuscript under submission.** This repository accompanies an unpublished manuscript and is provided so that reviewers and readers can inspect and reproduce the reported experiments. This README will be updated with the final reference and an archived DOI if the paper is accepted.
 
 Code accompanying the manuscript **"Selective Prediction via Margin Trajectory Instability for Reliable Molecular Property Prediction"** (Khawer, Qureshi, Wang; Hong Kong Metropolitan University).
 
@@ -167,7 +167,7 @@ Counts are the observed-label evaluation populations reported in the manuscript.
 
 ## Citation
 
-The manuscript is under review, so there is no final reference yet. Until it is published, please cite the repository release:
+The manuscript is under submission, so there is no final reference yet. Until it is published, please cite the repository release:
 
 ```bibtex
 @misc{khawer_mti_mpp,
